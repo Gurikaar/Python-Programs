@@ -1,0 +1,23 @@
+number = 12321
+# number = 123
+# number = 0
+# number = -121
+
+if number < 0:
+    print("Negative numbers are not palindrome")
+
+else:
+    original_number = number
+    reversed_number = 0
+
+    while number > 0:
+        last_digit = number % 10
+
+        reversed_number = reversed_number * 10 + last_digit
+
+        number = number // 10
+
+    if original_number == reversed_number:
+        print("Palindrome")
+    else:
+        print("Not a palindrome")
